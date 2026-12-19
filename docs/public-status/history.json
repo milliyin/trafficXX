@@ -1,22 +1,22 @@
 {
   "origin": "https://clickclash.milliyin.dev",
   "started_at": "2026-10-28T14:05:47.179210+00:00",
-  "checked_at": "2026-12-19T19:05:24.487569+00:00",
+  "checked_at": "2026-12-19T22:01:45.607815+00:00",
   "components": [
     {
       "name": "Website",
       "ok": true,
-      "latency_ms": 146.4
+      "latency_ms": 59.1
     },
     {
       "name": "Click API readiness",
       "ok": true,
-      "latency_ms": 195.5
+      "latency_ms": 111.3
     },
     {
       "name": "Leaderboard",
       "ok": true,
-      "latency_ms": 248.4
+      "latency_ms": 349.4
     }
   ],
   "history": [
@@ -3608,6 +3608,27 @@
           "name": "Leaderboard",
           "ok": true,
           "latency_ms": 248.4
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-19T22:01:45.607815+00:00",
+      "ok": true,
+      "components": [
+        {
+          "name": "Website",
+          "ok": true,
+          "latency_ms": 59.1
+        },
+        {
+          "name": "Click API readiness",
+          "ok": true,
+          "latency_ms": 111.3
+        },
+        {
+          "name": "Leaderboard",
+          "ok": true,
+          "latency_ms": 349.4
         }
       ]
     }
